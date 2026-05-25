@@ -40,3 +40,4 @@ dataset.json
 # Temp
 *.tmp
 *.log
+*.pdf
