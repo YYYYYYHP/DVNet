@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Data & checkpoints
+data/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.nii
+*.nii.gz
+*.h5
+*.hdf5
+dataset.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# macOS
+.DS_Store
+._*
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code
+.claude/
+
+# Temp
+*.tmp
+*.log
